@@ -48,12 +48,8 @@
         <div class="fa-solid fa-bars" id="menu-icon"></div>
         <ul class="navbar">
             <li><a href="index.html">Inicio</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-            <li><a href="carrito.html">Carrito</a></li>
-            <!--
             <li><a data-analytics-label="ver_contacto" data-analytics-origen="navbar" href="contacto.html">Contacto</a></li>
             <li><a data-analytics-label="ver_carrito" data-analytics-origen="navbar" href="carrito.html">Carrito</a></li>
-            -->
         </ul>
         <div class="social-icons">
             <a class="linkSocial fc"><i class="fa-brands fa-square-facebook"></i></a>
@@ -66,25 +62,25 @@
         <section class="opciones">
             <img src="img/Local/Banner.jpg" alt="Banner" class="banner">
             <div class="categoria-botones">
-                <button class="cat-btn" data-cat="Plantillas">Plantillas</button>
-                <button class="cat-btn" data-cat="Cordones">Cordones</button>
-                <button class="cat-btn" data-cat="Medias">Medias</button>
-                <button class="cat-btn" data-cat="Articulo-de-calzado">
+                <button class="cat-btn" data-cat="Plantillas" data-analytics-label="buscar_Categoria_plantillas" data-analytics-origen="btnCategoria" >Plantillas</button>
+                <button class="cat-btn" data-cat="Cordones" data-analytics-label="buscar_Categoria_cordones" data-analytics-origen="btnCategoria" >Cordones</button>
+                <button class="cat-btn" data-cat="Medias" data-analytics-label="buscar_Categoria_medias" data-analytics-origen="btnCategoria" >Medias</button>
+                <button class="cat-btn" data-cat="Articulo-de-calzado" data-analytics-label="buscar_Categoria_articulo_de_calzado" data-analytics-origen="btnCategoria" >
                     <span class="full">Articulos de calzado</span>
                     <span class="short">Art.Calzado</span>
                 </button>
-                <button class="cat-btn" data-cat="Accesorio-de-calzado">
+                <button class="cat-btn" data-cat="Accesorio-de-calzado" data-analytics-label="buscar_Categoria_accesorio_de_calzado" data-analytics-origen="btnCategoria" >
                     <span class="full">Accesorios de calzado</span>
                     <span class="short">Acc.Calzado</span>
                 </button>
-                <button class="cat-btn" data-cat="Llaveros">Llaveros</button>
-                <button class="cat-btn" data-cat="Vestimenta">Vestimenta</button>
-                <button class="cat-btn" data-cat="Fajas">Fajas</button>
-                <button class="cat-btn" data-cat="Articulos-de-mascotas">
+                <button class="cat-btn" data-cat="Llaveros" data-analytics-label="buscar_Categoria_llaveros" data-analytics-origen="btnCategoria" >Llaveros</button>
+                <button class="cat-btn" data-cat="Vestimenta" data-analytics-label="buscar_Categoria_vestimenta" data-analytics-origen="btnCategoria" >Vestimenta</button>
+                <button class="cat-btn" data-cat="Fajas" data-analytics-label="buscar_Categoria_fajas" data-analytics-origen="btnCategoria" >Fajas</button>
+                <button class="cat-btn" data-cat="Articulos-de-mascotas" data-analytics-label="buscar_Categoria_articulos_de_mascotas" data-analytics-origen="btnCategoria" >
                     <span class="full">Articulos de mascotas</span>
                     <span class="short">Art.Mascotas</span>
                 </button>
-                <button class="cat-btn cat-btn--todos" data-cat="todo">Todos</button>
+                <button class="cat-btn cat-btn--todos" data-cat="todo" data-analytics-label="buscar_Categoria_todo" data-analytics-origen="btnCategoria" >Todos</button>
                 <!-- Mas Botones Proximamente.
                 <button class="cat-btn" data-cat="">
                     <span class="full"></span>
@@ -116,7 +112,7 @@
         </section>
         
         <section class="carrito-ico">
-            <a href="carrito.html" class="icono-car">
+            <a href="carrito.html" class="icono-car" data-analytics-label="ver_carrito" data-analytics-origen="ico-carrito">
                 <span class="carrito-cantidad" id="carrito-cantidad">0</span>
                 <i class="fa-solid fa-cart-shopping"></i>
             </a>

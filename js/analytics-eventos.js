@@ -73,7 +73,7 @@
             }
         }
 
-        enviarEvento("clic_Interfaz", parametros);
+        enviarEvento("clic_interfaz", parametros);
     });
 
 })();

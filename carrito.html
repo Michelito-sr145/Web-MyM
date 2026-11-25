@@ -94,20 +94,20 @@
         <section class="Compra-Modal">
             <div class="opcion">
                 <h2 class="compra-title">¿Cómo deseas realizar tu pedido?</h2>
-                <button id="msj-wsp"><i class="fa-brands fa-whatsapp"></i></button>
-                <button id="msj-email"><i class="fa-regular fa-envelope"></i></button>
+                <button id="msj-wsp" data-analytics-label="enviarcompra_wsp" data-analytics-origen="carrito_compra"><i class="fa-brands fa-whatsapp"></i></button>
+                <button id="msj-email" data-analytics-label="btn_email_opcion" data-analytics-origen="carrito_compra"><i class="fa-regular fa-envelope"></i></button>
             </div>
             <div class="confirmacion-wsp">
                 <button class="reenviar-wsp">Reenviar mensaje <i class="fa-solid fa-rotate-right"></i></button>
                 <p>Síguenos en nuestras redes sociales:</p>
                 <div class="social-icons">
-                    <a class="linkSocial fc"><i class="fa-brands fa-square-facebook"></i></a>
-                    <a class="linkSocial ig"><i class="fa-brands fa-square-instagram"></i></a>
-                    <a class="linkSocial wsp"><i class="fa-brands fa-square-whatsapp"></i></a>
+                    <a class="linkSocial fc" data-analytics-label="link_facebook" data-analytics-origen="carrito_compra"><i class="fa-brands fa-square-facebook" ></i></a>
+                    <a class="linkSocial ig" data-analytics-label="link_instagram" data-analytics-origen="carrito_compra"><i class="fa-brands fa-square-instagram" ></i></a>
+                    <a class="linkSocial wsp" data><i class="fa-brands fa-square-whatsapp"></i></a>
                 </div>
                 <div>
                     <button class="atras-wsp"><i class="fa-solid fa-left-long"></i> volver</button>
-                    <button class="cerrar-confi-wsp">cerrar/vaciar</button>
+                    <button class="cerrar-confi-wsp" data-analytics-label="fin_compra_wsp" data-analytics-origen="carrito_compra">cerrar/vaciar</button>
                 </div>
             </div>
             <div class="form-email">
@@ -134,7 +134,7 @@
                     
                     <!-- Botón -->
                     <div class="form-actions">
-                        <button type="submit" class="send-email">
+                        <button type="submit" class="send-email" data-analytics-label="enviarcompra_email" data-analytics-origen="carrito_compra">
                             Enviar mensaje <i id="send-msj" class="fa-solid fa-paper-plane"></i>
                         </button>
                     </div>
@@ -152,7 +152,7 @@
                     <a class="linkSocial wsp"><i class="fa-brands fa-square-whatsapp"></i></a>
                 </div>
                 <button class="atras-email atras-confi-email"><i class="fa-solid fa-left-long"></i> volver</button>
-                <button class="cerrar-confi-email">cerrar/vaciar</button>
+                <button class="cerrar-confi-email" data-analytics-label="fin_compra_email" data-analytics-origen="carrito_compra">cerrar/vaciar</button>
             </div>
         </section>
     </main>
